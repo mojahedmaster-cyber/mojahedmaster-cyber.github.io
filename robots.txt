@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mojahedmaster-cyber.github.io/sitemap.xml
